@@ -45,6 +45,8 @@ Each presentation will be worth 15% of the final grade and evaluated on the basi
 
 At the end of the semester, students will deliver a report documenting and reflecting on the whole design process up to date. Specific requirements will be given in class.
 
+To facilitate the documentation and tracking of development, students are required to use source control (git or other) from the onset and make the repository available to the professor.
+
 ## 3. Exploring and experimenting with genres and subgenres
 
 In-class activities will be structured around the discovery and analysis of a number of genres (or subgenres) well suited to small teams of game makers. The objective is to complement the freeform game project assignment with a series of constrained design exercises. The notion of game genre itself will be problematized and discussed in class. These might include (not exhaustively):
@@ -88,3 +90,25 @@ The analyses of game genres will lead to in-class exercises of quick game design
 ## 4. Free studio time and technical workshops
 
 Most classes will have a buffer of free studio time during which students will be able to work on their project and discuss with the professor and peers. This will also be an opportunity for punctual technical workshops with game making tools when relevant to the given projects. 
+
+## 5. Requirements
+
+### Costs
+* The compulsory per semester [departmental fee ($50)](https://stores.concordia.ca/usage-of-consumable-materials-at-d-cart-labs-and-equipment-borrowing-privileges-from-cda-197b1b.html) covering lab maintenance, workshops, and equipment borrowing privileges from the depot
+* Students who plan to use the lab computers will need a [CDA Account (45$)](http://www.concordia.ca/finearts/cda/membership.html) to access the lab and equipment
+* Some research will entail buying or finding access to commercial games though the price range will remain reasonable.
+
+### Expected prior knowledge
+
+* Basic familiarity with digital game making tools.
+* Basic familiarity with game design concepts and practices.
+
+## 6. Resources
+### Schedule
+Can be found [here](https://github.com/unkelben/CART415-2019/wiki/Schedule).
+
+### References
+Specfic references or technical resources will be provided contextually in class. Students looking for additional material only have to ask the professor to find themselves immediately submerged in reading suggestions.
+
+### DCART Syllabus
+For more information on departmental course information and requirements (including fees, academic code of conduct, grading references) refer to the standardized [syllabus](http://www.concordia.ca/content/dam/finearts/design/docs/DCART_Syllabus_2019%20Final.pdf)
