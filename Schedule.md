@@ -30,4 +30,6 @@ sdf
 * Project update group B
 ## Week 13 - November 27th
 * Project update group C
+## [no class] December 4th
+* Final report submission
 
