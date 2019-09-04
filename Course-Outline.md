@@ -19,16 +19,17 @@ This course introduces students to experimental game design, especially through 
 
 ## 1.2 Evaluation
 - 45% In-class project updates
-- 25% Project documentation and report
-- 30% Genre analysis presentation
+- 20% Genre analysis presentation
+- 20% Project documentation and report
+- 15% Project demo
 
 ## 2. A Game Project, of course.
-This class is first an opportunity for students to conceive and develop a self-initiated game (or generally playful interactive piece) project with the support and mentorship of a professor and peers. In contrast to typical project-based courses, this studio acknowledges that all projects mature at different paces and not all fit nicely in the usual 13-week university semester format. This is why the focus of this assignment is on the design process and the evaluation is made on progress made. There will be opportunities in class to iterate at the ideation level and prototype aspects of the project without necessarily reaching a finalized state by the end of the semester.
+This class is first an opportunity for students to conceive and develop a self-initiated game (or generally playful interactive piece) project with the support and mentorship of a professor and peers. In contrast to typical project-based courses, this studio acknowledges that all projects mature at different paces and not all fit nicely in the usual 13-week university semester format. This is why the focus of this assignment is on the design process and the evaluation is mostly made on progress made. There will be opportunities in class to iterate at the ideation level and prototype aspects of the project without necessarily reaching a finalized state by the end of the semester. The finale deliverable is a "demo" that can take many forms but must communicate the game idea and current state of progress in the most effective way.
 
 This assignment can be either individual or team-based.
 
 ### 2.1 In-class project updates [deliverable: 3 x 15%]
-Every four weeks (3 times in the semester), students will have to report on their progress. This will take the form of a  prepared public presentation that will communicate the project's current design and development states. It will be accompanied by sketched, mock-ups, videos of implemented behaviors, charts, reference material, and whatever is necessary to convey the creator's current thinking on the piece.
+Every four weeks (3 times in the semester), students will have to report on their progress. This will take the form of a  prepared public **5 minute** presentation that will communicate the project's current design and development states. It will be accompanied by sketched, mock-ups, videos of implemented behaviors, charts, reference material, and whatever is necessary to convey the creator's current thinking on the piece.
 
 These updates will have to show evidence of the student's response to the professor's personalized requests. Depending on the proposition, students might be asked to prototype some aspect of their concept, design visual maquettes, research and analyze a number of games, etc.
 
@@ -41,11 +42,20 @@ Each presentation will be worth 15% of the final grade and evaluated on the basi
 - Satisfaction of specific requests
 - Sensitivity to game design issues
 
-### 2.2 Final project report [deliverable: 25%]
+### 2.2 Final project report [deliverable: 20%]
 
 At the end of the semester, students will deliver a report documenting and reflecting on the whole design process up to date. Specific requirements will be given in class.
 
 To facilitate the documentation and tracking of development, students are required to use source control (git or other) from the onset and make the repository available to the professor.
+
+### 2.3 Final project demo [deliverable: 15%]
+
+The project's final deliverable is a "demo" showcasing the game project in the most efficient way given the current state of development. Demos can come in various forms: full game, a portion of the game, a video (containing real of mockup gameplay footage), a web site, etc.
+
+Evaluation criteria are:
+- Presentation
+- Efficiency (the essential points of the project must be assessable in a few minutes)
+- Originality
 
 ## 3. Exploring and experimenting with genres and subgenres
 
@@ -66,7 +76,7 @@ In-class activities will be structured around the discovery and analysis of a nu
 - Interactive fiction
 - etc.
 
-### Genre analysis presentation [Deliverable : 30%]
+### Genre analysis presentation [Deliverable : 20%]
 
 To add substance to the discussion, teams of students will be assembled and assigned a genre to study and analyze. This will entail researching the games brought together by the label, playing a number of them, reading what the press, players and possibly scholars are writing on them, and communicating this to the class. A number of obligatory games and papers will be assigned by the professor. The objective is to try to grasp and convey the formal, cultural, technical and/or social continuities that make these categories meaningful.
 
