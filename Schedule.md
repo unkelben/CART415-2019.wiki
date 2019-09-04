@@ -7,7 +7,7 @@ Schedule will be updated to reflect decisions made in class
 * Hybrid game mandate
 * Planning the semester
 ### Week 2 - September 11th
-* Deep simulation games (Jonathan)
+* Game genre presentation by professor.
 ### Week 3 - September 18th
 * Project update group A
 ### Week 4 - September 25th
