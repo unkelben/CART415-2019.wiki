@@ -11,24 +11,32 @@ Schedule will be updated to reflect decisions made in class
 ### Week 3 - September 18th
 * Project update group A
 ### Week 4 - September 25th
+* Game genre group 1
 * Project update group B
 ### Week 5 - October 2nd
+* Game genre group 2
 * Project update group C
 ### Week 6 - October 9th
-sdf
+* Game genre group 3
 ### Week 7 - October 16th
+* Game genre group 4
 * Project update group A
 ### Week 8 - October 23rd
+* Game genre group 5
 * Project update group B
 ### Week 9 - October 30th
+* Game genre group 6
 * Project update group C
 ### Week 10 - November 6th
-sdf
+* Game genre group 7
 ### Week 11 - November 13th
+* Game genre group 8
 * Project update group A
 ### Week 12 - November 20th
+* Game genre group 9
 * Project update group B
 ### Week 13 - November 27th
+* Game genre group 10
 * Project update group C
 ### [no class] December 4th
 * Final report submission
