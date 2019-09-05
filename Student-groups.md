@@ -5,12 +5,12 @@
 * Christopher Cenci
 * Madison Alrod
 * Xiaojie Wu
-* Corinne Leigh Ouimet-Bernardo
+* Eugène Fournier
 * Dylan Hancock
 * Benjamin Delorme
 
 ### Group B
-* Marianne De Bonis
+* Corinne Leigh Ouimet-Bernardo
 * Sabrina Shipanock
 * Antoine Racine-Gingras
 * Kathleen Kirkwood
@@ -18,6 +18,7 @@
 * Ebrahim Badawi
 * Mariia Krotkykh
 * Allan Pichardo
+* Ali Egseem
 
 ### Group C
 * Thomas Gillard
