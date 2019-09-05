@@ -11,10 +11,10 @@ Schedule will be updated to reflect decisions made in class
 ### Week 3 - September 18th
 * Project update group A
 ### Week 4 - September 25th
-* Game genre group 1
+* Idle Games presentation by Allan, Ali and Emily
 * Project update group B
 ### Week 5 - October 2nd
-* Game genre group 2
+* Newsgames presentation by Ebrahim and Martin-John
 * Project update group C
 ### Week 6 - October 9th
 * Game genre group 3
