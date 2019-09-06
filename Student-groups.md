@@ -21,7 +21,7 @@
 * Ali Egseem
 
 ### Group C
-* Thomas Gillard
+* Catherine Weng
 * Marie-Ève Cousineau
 * Yasmine Roy
 * Ariana G. Hipsagh
