@@ -26,7 +26,7 @@ Schedule will be updated to reflect decisions made in class
 * Interactive Fiction (Mariia and Madison)
 * Project update group B
 ### Week 9 - October 30th
-* Game genre group 6
+* Metaphorical Games (Yasmine and Benjamin)
 * Project update group C
 ### Week 10 - November 6th
 * Game genre group 7
