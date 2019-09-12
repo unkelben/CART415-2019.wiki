@@ -31,7 +31,7 @@ Schedule will be updated to reflect decisions made in class
 ### Week 10 - November 6th
 * Game genre group 7
 ### Week 11 - November 13th
-* Game genre group 8
+* Deep simulation games (Jennifer, Victor, Marie-Ève)
 * Project update group A
 ### Week 12 - November 20th
 * Game genre group 9
