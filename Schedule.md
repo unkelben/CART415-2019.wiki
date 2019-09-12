@@ -17,6 +17,7 @@ Schedule will be updated to reflect decisions made in class
 * Newsgames presentation by Ebrahim and Martin-John
 * Project update group C
 ### Week 6 - October 9th
+* Art Games by Matteo and Chris
 * Game genre group 3
 ### Week 7 - October 16th
 * Game genre group 4
