@@ -11,7 +11,7 @@ Schedule will be updated to reflect decisions made in class
 ### Week 3 - September 18th
 * Project update group A
 ### Week 4 - September 25th
-* Idle Games presentation by Allan, Ali and Emily
+* Idle Games presentation by Allan and Emily
 * Project update group B
 ### Week 5 - October 2nd
 * Newsgames presentation by Ebrahim and Martin-John
