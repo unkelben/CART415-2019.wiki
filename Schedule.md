@@ -20,7 +20,7 @@ Schedule will be updated to reflect decisions made in class
 * Art Games by Matteo and Chris
 * Game genre group 3
 ### Week 7 - October 16th
-* Game genre group 4
+* AR games by Ariana and Joseph
 * Project update group A
 ### Week 8 - October 23rd
 * Game genre group 5
