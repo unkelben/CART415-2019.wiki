@@ -23,7 +23,7 @@ Schedule will be updated to reflect decisions made in class
 * AR games by Ariana and Joseph
 * Project update group A
 ### Week 8 - October 23rd
-* Game genre group 5
+* Interactive Fiction (Mariia and Madison)
 * Project update group B
 ### Week 9 - October 30th
 * Game genre group 6
