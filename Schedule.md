@@ -29,7 +29,7 @@ Schedule will be updated to reflect decisions made in class
 * Metaphorical Games (Yasmine and Benjamin)
 * Project update group C
 ### Week 10 - November 6th
-* Game genre group 7
+* Escape room games (Gerald, Sabrina, Kathleen)
 ### Week 11 - November 13th
 * Deep simulation games (Jennifer, Victor, Marie-Ève)
 * Project update group A
