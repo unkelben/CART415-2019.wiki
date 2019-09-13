@@ -34,7 +34,7 @@ Schedule will be updated to reflect decisions made in class
 * Deep simulation games (Jennifer, Victor, Marie-Ève)
 * Project update group A
 ### Week 12 - November 20th
-* Game genre group 9
+* Social deduction games (Dylan, Eugène, Jonathan)
 * Project update group B
 ### Week 13 - November 27th
 * Game genre group 10
