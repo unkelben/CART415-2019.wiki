@@ -37,7 +37,7 @@ Schedule will be updated to reflect decisions made in class
 * Social deduction games (Dylan, Eugène, Jonathan)
 * Project update group B
 ### Week 13 - November 27th
-* Game genre group 10
+* Rythm games (Ali, Corinne, Catherine)
 * Project update group C
 ### [no class] December 4th
 * Final report submission
