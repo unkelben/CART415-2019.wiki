@@ -7,9 +7,10 @@ Schedule will be updated to reflect decisions made in class
 * Hybrid game mandate
 * Planning the semester
 ### Week 2 - September 11th
-* Game genre presentation by professor.
+* Adventure game genre presentation by professor.
 ### Week 3 - September 18th
 * Project update group A
+* Lecture on the game design process (from a pragmatic / constructivist perspective)
 ### Week 4 - September 25th
 * Idle Games presentation by Allan and Emily
 * Project update group B
