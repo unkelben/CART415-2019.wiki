@@ -27,7 +27,7 @@ Schedule will be updated to reflect decisions made in class
 * Interactive Fiction (Mariia and Madison)
 * Project update group B
 ### Week 9 - October 30th
-* Metaphorical Games (Yasmine and Benjamin)
+* Metaphorical Games (Yasmine, Benjamin and Antoine)
 * Project update group C
 ### Week 10 - November 6th
 * Escape room games (Gerald, Sabrina, Kathleen)
