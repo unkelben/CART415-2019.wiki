@@ -45,15 +45,18 @@ Each presentation will be worth 15% of the final grade and evaluated on the basi
 ### 2.2 Final project report [deliverable: 20%]
 
 At the end of the semester, students will deliver a report documenting and reflecting on the whole design process up to date. 
+
 To facilitate the documentation and tracking of development, students are required to use source control (git or other) from the onset and make the repository available to the professor.
+
 The final report is an _editable_ text document of ~5 pages single space _reflecting_ on the design process of the project. This should minimally cover three "moments" (the project updates), discussing the evolution of general design objectives, how these changed or not (and why) while "conversing with the situation"; the design methods used to progress (documents, pitches, diagrams, sketches, mockups, prototypes, etc.) and how they informed design changes; and a final evaluation of the state of the design, an appreciation of its value and future developments (justified).
+
 Evaluation criteria are:
 - Clarity of expression
 - Sensibility to game design
 
 ### 2.3 Final project 'demo' [deliverable: 15%]
 
-The project's final deliverable is a "demo" showcasing the game project in the most efficient way given the current state of development. The required format is a single page web site inspired of Kickstarter campaigns. Depending on the material available this can make use of videos (actual gameplay capture, mockup or inspirational montage), images (screen captures, sketches, explanatory diagrams, etc), animated GIFs (to illustrate dynamic behaviors), and a series of efficient text sections. The page can cover (not exhaustively: focus on what is relevant and impactful for your project): main concept, world-building and narrative trajectory, characters, visual signature, gameplay concepts, "like these other games but", list of features, etc.
+The project's final deliverable is a "demo" showcasing the game project in the most efficient way given the current state of development. The required format is a single page web site inspired of Kickstarter campaigns. Depending on the material available this can make use of videos (actual gameplay capture, mockup or inspirational montage), images (screen captures, sketches, explanatory diagrams, etc), animated GIFs (to illustrate dynamic behaviors), links to a playable prototype, and a series of efficient text sections. The page can cover (not exhaustively: focus on what is relevant and impactful for your project): main concept, world-building and narrative trajectory, characters, visual signature, gameplay concepts, "like these other games but", list of features, etc.
 
 Evaluation criteria are:
 - Clarity (we get it easily and quickly)
