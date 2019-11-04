@@ -33,13 +33,10 @@ Schedule will be updated to reflect decisions made in class
 * Escape room games (Gerald, Sabrina, Kathleen)
 ### Week 11 - November 13th
 * Deep simulation games (Jennifer, Victor, Marie-Ève)
-* Project update group A
 ### Week 12 - November 20th
-* Social deduction games (Dylan, Eugène, Jonathan)
-* Project update group B
-### Week 13 - November 27th
 * Rythm games (Ali, Corinne, Catherine)
-* Project update group C
+### Week 13 - November 27th
+* Project update groups A, B, C
 ### [no class] December 4th
-* Final report submission
+* Final report and demo submissions
 
